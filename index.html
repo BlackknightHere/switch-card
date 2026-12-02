@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f8f0">
+  <title>Smart Vocabulary</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="community.css">
+  <script defer src="config.js"></script>
+  <script defer src="core.js"></script>
+  <script defer src="words.js"></script>
+  <script defer src="lesson.js"></script>
+  <script defer src="accounts.js"></script>
+  <script defer src="ai.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="community.js"></script>
+</head>
+<body>
+  <main id="auth-page" class="auth-page"></main>
+  <div id="learning-shell" hidden>
+  <a class="skip" href="#main">ข้ามไปเนื้อหาหลัก</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <button type="button" class="brand" data-action="home" aria-label="Smart Vocabulary · หัวข้อทั้งหมด">
+        <span class="brand-mark" aria-hidden="true"><i></i></span>
+        <span>Smart Vocabulary</span>
+      </button>
+      <div class="header-tools">
+        <button type="button" class="restart" data-action="restart" hidden>
+          <span aria-hidden="true">↻</span> เรียนใหม่
+        </button>
+        <div id="account"></div>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="site-main"></main>
+  <p id="notice" class="notice" role="status" hidden></p>
+  <dialog id="account-dialog" aria-labelledby="account-title"></dialog>
+  <button type="button" id="chat-launch" class="chat-launch" data-ui="toggle-chat" aria-label="เปิดแชท" aria-controls="chat-panel" aria-expanded="false">
+    <span class="bubble-icon" aria-hidden="true">···</span>
+    <span id="chat-count" class="chat-count" hidden></span>
+  </button>
+  <section id="chat-panel" class="chat-panel" aria-labelledby="chat-title" hidden></section>
+  </div>
+  <noscript>เปิด JavaScript ในเบราว์เซอร์เพื่อใช้แฟลชการ์ด</noscript>
+</body>
+</html>
